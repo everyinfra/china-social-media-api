@@ -141,7 +141,7 @@ One data API test like the ones above, every day on Telegram: [t.me/everyinfra](
 <!-- company-info -->
 ## Company
 
-EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com/en/xiaohongshu-api?ref=d1-repo-cnsoc-b1)
 <!-- /company-info -->
 
 ## License
