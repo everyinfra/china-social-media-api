@@ -63,7 +63,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 
 ### 怎么收费
 
-按调用次数计费，没有月费。失败的调用不收费。个别接口查到「内容不存在」也算一次调用，写在那个平台的 README 里。价格见 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=china-social-media-api&utm_content=zh_pricing>
+按调用次数计费，没有月费。支持在控制台设置单 Key 消费上限与 RPM 速率限制。个别接口查到「内容不存在」也算一次调用，写在那个平台的 README 里。价格见 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=china-social-media-api&utm_content=zh_pricing>
 
 用数据时请遵守所在地法律和平台条款，用到昵称、头像等个人信息时只留业务用得上的字段。
 
@@ -128,9 +128,20 @@ Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a U
 
 ### Price
 
-Billing is per call, with no monthly fee. Failed calls are not charged. A few endpoints count "this item does not exist" as one call, and the platform's README says so. Prices: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=china-social-media-api&utm_content=en_pricing>
+Billing is per call, with no monthly fee. Set per-key USD spend caps and RPM limits in the console. A few endpoints count "this item does not exist" as one call, and the platform's README says so. Prices: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=china-social-media-api&utm_content=en_pricing>
 
 Follow applicable law and each platform's terms when you use the data. When you use personal information such as nicknames and avatars, keep only the fields you need.
+
+<!-- ecosystem-shelf -->
+## Official EveryInfra Ecosystem (138 Platforms · 1,142 Structured APIs)
+
+- **Cloud CLI** (no local Chrome/cookies): [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli) (`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`)
+- **Dify Marketplace Official Plugin**: [EveryInfra on Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
+- **n8n Verified Community Node**: [`n8n-nodes-everyinfra@0.2.3`](https://github.com/everyinfra/n8n-nodes-everyinfra)
+- **Official Chrome Extension**: [EveryInfra on Chrome Web Store](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)
+- **MCP Server & SDKs** (Node · Python · Go · Ruby · LangChain · CrewAI · LlamaIndex · Haystack · PydanticAI · OpenAI Agents · Vercel AI): [`everyinfra/everyinfra-agent-plugins`](https://github.com/everyinfra/everyinfra-agent-plugins)
+- **Full API Docs & Console**: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-repo-cnsoc-b1)
+<!-- /ecosystem-shelf -->
 
 ## Updates
 
