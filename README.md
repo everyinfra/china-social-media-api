@@ -133,7 +133,7 @@ Billing is per call, with no monthly fee. Set per-key USD spend caps and RPM lim
 Follow applicable law and each platform's terms when you use the data. When you use personal information such as nicknames and avatars, keep only the fields you need.
 
 <!-- ecosystem-shelf -->
-## Official EveryInfra Ecosystem (138 Platforms · 1,142 Structured APIs)
+## Official EveryInfra Ecosystem (156 Platforms · 1,595 Structured APIs)
 
 - **Cloud CLI** (no local Chrome/cookies): [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli) (`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`)
 - **Dify Marketplace Official Plugin**: [EveryInfra on Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
